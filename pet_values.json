@@ -1,0 +1,690 @@
+{
+  "corrupted_kitsune": {
+    "name": "Corrupted Kitsune",
+    "value": "55 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T19:14:22.511000+00:00",
+    "message_id": 1406717814420537560,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406717316804251898/latest.png?ex=68a37b17&is=68a22997&hm=ab3b3727fff5419d7942dc0fbf1ece6a4f172d3764182bac5124422b3af6b2a5&=&format=webp"
+  },
+  "kitsune": {
+    "name": "Kitsune",
+    "value": "1260 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-17T19:13:08.082000+00:00",
+    "message_id": 1406717502242816153,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406717386991603833/1000.png?ex=68a37b28&is=68a229a8&hm=32526ea6bf2f3bf252c9696f79829f290a9b5fb3b217ae5744fe16bb711e64b2&=&format=webp&width=860&height=817"
+  },
+  "griffin": {
+    "name": "Griffin",
+    "value": "30 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-27T10:55:39.979000+00:00",
+    "message_id": 1410216188881146059,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1410216078176555008/latest.png?ex=68b03591&is=68aee411&hm=d26cc46064a9d203f238d5c3edaa13415a7f42a4aead243b1df26c97011ed172&=&format=webp"
+  },
+  "green_bean": {
+    "name": "Green Bean",
+    "value": "15 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-25T00:31:59.835000+00:00",
+    "message_id": 1409334461690024057,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1409334352944300135/latest.png?ex=68ad0065&is=68abaee5&hm=c1a13a770f721c50aebd7e0195f4ec4c524736e7c7d71489f3db3c6c3c02042c&=&format=webp"
+  },
+  "red_fox": {
+    "name": "Red Fox",
+    "value": "10 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T19:32:56.221000+00:00",
+    "message_id": 1406722485659107511,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406722527635443782/latest.png?ex=68a37ff2&is=68a22e72&hm=288de6ade71a0f8a53a432c5c7e221fce47231be637c199078040419f315c703&=&format=webp"
+  },
+  "dragonfly": {
+    "name": "Dragonfly",
+    "value": "90 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T19:32:10.118000+00:00",
+    "message_id": 1406722292288979076,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406722133031391272/latest.png?ex=68a37f94&is=68a22e14&hm=9764b129ede1f35ef1f447dcf096e4d7f2e0ee172902b949207446f9c43b11da&=&format=webp&width=817&height=817"
+  },
+  "queen_bee": {
+    "name": "Queen Bee",
+    "value": "95 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T19:31:09.371000+00:00",
+    "message_id": 1406722037497725100,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406721865585660097/latest.png?ex=68a37f54&is=68a22dd4&hm=ccc8b10d7aa57e09c52b227536efeaecfc9b9117030b973702b82dd4408b39ef&=&format=webp"
+  },
+  "lobster_thermidor": {
+    "name": "Lobster Thermidor",
+    "value": "80 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T19:30:09.169000+00:00",
+    "message_id": 1406721784992235631,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406721601277399040/latest.png?ex=68a37f15&is=68a22d95&hm=dd07fbde9455227bab4b698be78fc95533e6b6942762f41068115775c4282980&=&format=webp"
+  },
+  "mizuchi": {
+    "name": "Mizuchi",
+    "value": "Unreleased",
+    "demand": "Unknown",
+    "last_updated": "2025-08-17T19:28:33.963000+00:00",
+    "message_id": 1406721385669070860,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406721239111700521/latest.png?ex=68a37ebf&is=68a22d3f&hm=4ff4d77edc2765eaa3020948bdca27fcc8c0ccf955dcc94c98fa526cd011a4fc&=&format=webp"
+  },
+  "blood_owl": {
+    "name": "Blood Owl",
+    "value": "20 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T19:26:53.466000+00:00",
+    "message_id": 1406720964154101830,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406720880264089641/latest.png?ex=68a37e69&is=68a22ce9&hm=03274eb024e5684b3dfb90c64c5aa9221e9ad07f5ad8977ae29e2cd64fc9376c&=&format=webp"
+  },
+  "french_fry_ferret": {
+    "name": "French Fry Ferret",
+    "value": "70 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T19:26:02.318000+00:00",
+    "message_id": 1406720749623836803,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406720663699456170/latest.png?ex=68a37e35&is=68a22cb5&hm=5d29a0b2c041b8037eb1d8fa6a59d79d22ab1db172d98111a76ac57a8945f918&=&format=webp"
+  },
+  "spinosaurus": {
+    "name": "Spinosaurus",
+    "value": "205 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T19:23:30.867000+00:00",
+    "message_id": 1406720114392436776,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406720034604060722/latest.png?ex=68a37d9f&is=68a22c1f&hm=59c02f38f789964c651b1b992805421b884e712c261e31544648606ce6e51f3f&=&format=webp"
+  },
+  "fennec_fox": {
+    "name": "Fennec Fox",
+    "value": "380 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T19:19:49.138000+00:00",
+    "message_id": 1406719184393601097,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406719069356560404/latest.png?ex=68a37cb9&is=68a22b39&hm=5b8703401ff3135e7041fbab037ef73a234597d2fda571426977bf880b42a0ff&=&format=webp"
+  },
+  "golden_goose": {
+    "name": "Golden Goose",
+    "value": "55 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-17T19:18:36.507000+00:00",
+    "message_id": 1406718879757111506,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406718696071626902/latest.png?ex=68a37c60&is=68a22ae0&hm=4b8aa1893c6ac34be7a9d8701da8a2a422177aa33492798cb1fc8bb7d2d8f436&=&format=webp"
+  },
+  "disco_bee": {
+    "name": "Disco Bee",
+    "value": "475 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-17T19:17:13.239000+00:00",
+    "message_id": 1406718530505932800,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406718414835290132/latest.png?ex=68a37c1d&is=68a22a9d&hm=effaee07337eebc435d0e126bd62b3d6e1cc08f5094844cb49a5b80bfec06ed9&=&format=webp"
+  },
+  "raccoon": {
+    "name": "Raccoon",
+    "value": "670 Mimic Value",
+    "demand": "Extremely High",
+    "last_updated": "2025-08-17T19:16:13.477000+00:00",
+    "message_id": 1406718279845941288,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406718186367221801/latest.png?ex=68a37be7&is=68a22a67&hm=e2c26f2ea232a3a6ffa5896ad0d1169cf4d64d54f01b55dce4823402ae838f65&=&format=webp"
+  },
+  "junkbot": {
+    "name": "Junkbot",
+    "value": "8 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-31T07:37:17.373000+00:00",
+    "message_id": 1411615817195454614,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411615655228215528/latest.png?ex=68b54d06&is=68b3fb86&hm=7653402b88c090576663c7f36d00d8bcdb998364582e6d0953dcd97d7fa75633&=&format=webp"
+  },
+  "mochi_mouse": {
+    "name": "Mochi Mouse",
+    "value": "3.5 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-31T07:35:59.841000+00:00",
+    "message_id": 1411615492002676796,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411615405939884042/latest.png?ex=68b54ccb&is=68b3fb4b&hm=7ece13b45d592995f3beb43ac897252485cbe2d89673c1d6d77ed2634b38108a&=&format=webp"
+  },
+  "spaghetti_sloth": {
+    "name": "Spaghetti Sloth",
+    "value": "13 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-31T07:34:50.527000+00:00",
+    "message_id": 1411615201278693377,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411615116562137169/latest.png?ex=68b54c86&is=68b3fb06&hm=c3edec17208f5e388b6cf58ae3891ac4e2af65acc27ad2fd0356e73bcfbdc622&=&format=webp"
+  },
+  "koi": {
+    "name": "Koi",
+    "value": "6 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-31T07:34:12.164000+00:00",
+    "message_id": 1411615040372473886,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411614933543686154/latest.png?ex=68b54c5a&is=68b3fada&hm=486e6e588abacacbf7185857bf430b696b1c48958bba8f8bacc7d3fa42b7e6bc&=&format=webp"
+  },
+  "kappa": {
+    "name": "Kappa",
+    "value": "11 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-31T07:33:35.767000+00:00",
+    "message_id": 1411614887712522260,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411614797547442176/latest.png?ex=68b54c3a&is=68b3faba&hm=ab8c92b19e79d2d86837992cc40747130d2afb75593b044a0f4419b0a9c0e155&=&format=webp"
+  },
+  "brontosaurus": {
+    "name": "Brontosaurus",
+    "value": "40 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-31T07:33:04.240000+00:00",
+    "message_id": 1411614755478704260,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411614669759709285/latest.png?ex=68b54c1b&is=68b3fa9b&hm=a015676cbfc1a96c67a27940dd3a9fc0d354e244d5a0356ea4ec44197ba788bd&=&format=webp"
+  },
+  "pterodactyl": {
+    "name": "Pterodactyl",
+    "value": "5 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-31T07:32:28.611000+00:00",
+    "message_id": 1411614606039711885,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411614514494967928/latest.png?ex=68b54bf6&is=68b3fa76&hm=f85c6f9c7a8b6838034e87bb95973d63e15650ddf5ef37b74fcd218144067449&=&format=webp"
+  },
+  "ankylosaurus": {
+    "name": "Ankylosaurus",
+    "value": "3 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-31T07:31:22.537000+00:00",
+    "message_id": 1411614328905400361,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411614238153113651/latest.png?ex=68b54bb4&is=68b3fa34&hm=be89cc82145e641613fbd7df8efe583b76a22b4028c6c2caa3aa6e39a052389b&=&format=webp"
+  },
+  "dilophosaurus": {
+    "name": "Dilophosaurus",
+    "value": "13 Mimic Value",
+    "demand": "Extremely High",
+    "last_updated": "2025-08-31T07:30:48.526000+00:00",
+    "message_id": 1411614186253058089,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411614088924237825/latest.png?ex=68b54b91&is=68b3fa11&hm=56290da87854755131f9663a3fbd7721556d66b22edd0980f2b9ac30022851bd&=&format=webp"
+  },
+  "axolotl": {
+    "name": "Axolotl",
+    "value": "6 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-31T07:30:12.640000+00:00",
+    "message_id": 1411614035736006767,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411613898645180488/latest.png?ex=68b54b63&is=68b3f9e3&hm=4777f668c4cd1ef7e8617f82ae1f14fc5960374388e5833ef9b86bb9746c8ae6&=&format=webp"
+  },
+  "lemon_lion": {
+    "name": "Lemon Lion",
+    "value": "10 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-25T05:15:13.904000+00:00",
+    "message_id": 1409405739981864991,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1409405654405349477/latest.png?ex=68ad42cd&is=68abf14d&hm=9902c4e4856f8ae5c00e66a5c5292bf7e681490b9ceb3be8463cd472057e71ea&=&format=webp"
+  },
+  "hyacinth_macaw": {
+    "name": "Hyacinth Macaw",
+    "value": "3 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-25T00:37:07.701000+00:00",
+    "message_id": 1409335752973750393,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1409335667397492848/latest.png?ex=68ad019f&is=68abb01f&hm=d77bc4519b90ff3fa0c948b6953798b5d67d65030f48780d228bdb782b294982&=&format=webp"
+  },
+  "night_owl": {
+    "name": "Night Owl",
+    "value": "6 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-25T00:36:16.424000+00:00",
+    "message_id": 1409335537902289061,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1409335458420232242/1000.png?ex=68ad016d&is=68abafed&hm=070d17dae51ffe9614aea3fb0a7a7b19346ae523e85c367c3b10d7edfc348b69&=&format=webp&width=817&height=817"
+  },
+  "blood_kiwi": {
+    "name": "Blood Kiwi",
+    "value": "8 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-25T00:35:10.939000+00:00",
+    "message_id": 1409335263238426656,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1409335184209346671/latest.png?ex=68ad012c&is=68abafac&hm=3df1d4ad3b2a24a712e862c82ecf47be3f455854d53ddedc6d235139a315d5cc&=&format=webp"
+  },
+  "cooked_owl": {
+    "name": "Cooked Owl",
+    "value": "10 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-25T00:34:38.219000+00:00",
+    "message_id": 1409335126000668752,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1409335038281252995/latest.png?ex=68ad0109&is=68abaf89&hm=66b7f3bcd90143a1b3c692ec706d0e2c3dd1cd9473e76f88443521c1c7d245af&=&format=webp"
+  },
+  "echo_frog": {
+    "name": "Echo Frog",
+    "value": "6 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-25T00:33:47.290000+00:00",
+    "message_id": 1409334912389087373,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1409334810144407613/latest.png?ex=68ad00d2&is=68abaf52&hm=e30552bea6dfde4a04b77f4dd0ed2645df886d3248629e58d77021d8464f9ccd&=&format=webp"
+  },
+  "golden_bee": {
+    "name": "Golden Bee",
+    "value": "Unreleased",
+    "demand": "Unknown",
+    "last_updated": "2025-08-17T22:58:41.946000+00:00",
+    "message_id": 1406774267382726717,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406774155742806107/latest.png?ex=68a3b007&is=68a25e87&hm=f19f636f961ab529286057bbebce546f86d4a400d4d3947f7431a1fbf569a35e&=&format=webp"
+  },
+  "owl": {
+    "name": "Owl",
+    "value": "6 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T22:57:45.434000+00:00",
+    "message_id": 1406774030354219038,
+    "image_url": "https://cdn.discordapp.com/attachments/1392596655903215677/1406772899771191429/latest.png?ex=68a3aedb&is=68a25d5b&hm=7b0f460b50aec4c739daeea45232ae835e4cdcd1516cb8eedd1fb065bbb802af"
+  },
+  "firefly": {
+    "name": "FireFly",
+    "value": "Unreleased",
+    "demand": "Unknown",
+    "last_updated": "2025-08-17T22:52:05.153000+00:00",
+    "message_id": 1406772603112132729,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406772502935634031/latest.png?ex=68a3ae7d&is=68a25cfd&hm=41d06c2439556d25c11fd30862e7ee96b91b1c634aa9c814df10b7f9fbb4850a&=&format=webp"
+  },
+  "chicken_zombie": {
+    "name": "Chicken Zombie",
+    "value": "35 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T22:51:16.172000+00:00",
+    "message_id": 1406772397671190669,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406772212421230743/latest.png?ex=68a3ae38&is=68a25cb8&hm=449147229b74262571b0485115e3e6d1b6b2f16f0cd6b918e3006fcc73a9ba36&=&format=webp"
+  },
+  "hamster": {
+    "name": "Hamster",
+    "value": "2 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T22:50:09.020000+00:00",
+    "message_id": 1406772116015026357,
+    "image_url": "https://cdn.discordapp.com/attachments/1392596655903215677/1406767826953441331/image0.jpg?ex=68a3aa22&is=68a258a2&hm=cd92a212be4b97a9e97435917d5af3a44b26ccc04df4bf52b4a1e9397c76268a&"
+  },
+  "golem": {
+    "name": "Golem",
+    "value": "3 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T22:03:48.308000+00:00",
+    "message_id": 1406760452863688714,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406756756654395422/latest.png?ex=68a39fd3&is=68a24e53&hm=713a5375797dcb128aff47695f3c9edc7270a0ff51f66469631be152466c85b8&=&format=webp"
+  },
+  "mimic_octopus": {
+    "name": "Mimic Octopus",
+    "value": "100 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-17T21:54:11.267000+00:00",
+    "message_id": 1406758032578183188,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406756724546994458/latest.png?ex=68a39fcb&is=68a24e4b&hm=f0e671b44a6415cc3b07c1eac5b0e217c8af8e92740d1cdf57b4ae528db38a57&=&format=webp"
+  },
+  "pack_bee": {
+    "name": "Pack Bee",
+    "value": "4 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T21:54:09.069000+00:00",
+    "message_id": 1406758023359238244,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406756697464373278/latest.png?ex=68a39fc4&is=68a24e44&hm=7832d867d54b6f59bb8620b76c2412628aa4f384d4cc7e916e6f6fce818a4816&=&format=webp"
+  },
+  "butterfly": {
+    "name": "Butterfly",
+    "value": "405 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-17T21:54:06.696000+00:00",
+    "message_id": 1406758013406023711,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406756640438489148/latest.png?ex=68a39fb7&is=68a24e37&hm=64317a27dcef410a7a334f3651b58c6018f04fa99400ac64ed1ec560cab18405&=&format=webp"
+  },
+  "bear_bee": {
+    "name": "Bear Bee",
+    "value": "7 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T21:53:48.980000+00:00",
+    "message_id": 1406757939099996364,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406756605428764692/latest.png?ex=68a39faf&is=68a24e2f&hm=24c4ee80a90c768bb5ee3d1e64c34140c796de49ba76597d58c40f2430da0092&=&format=webp"
+  },
+  "squirell": {
+    "name": "Squirell",
+    "value": "0.7 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T21:53:19.213000+00:00",
+    "message_id": 1406757814248149012,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406756563171016824/latest.png?ex=68a39fa4&is=68a24e24&hm=0ce6f5ff22121729d641da6f21a35609db9ffde45ca5a9010dc6a673a3821d30&=&format=webp"
+  },
+  "red_giant_ant": {
+    "name": "Red Giant Ant",
+    "value": "0.7 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T21:52:56.872000+00:00",
+    "message_id": 1406757720543199355,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406756450587377747/latest.png?ex=68a39f8a&is=68a24e0a&hm=4ad9ec06c4dfff69335989bdda178dbae459257164facca6bb7430dcda3a545f&=&format=webp"
+  },
+  "praying_mantis": {
+    "name": "Praying Mantis",
+    "value": "2 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T21:52:21.338000+00:00",
+    "message_id": 1406757571502801007,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406756419918762095/latest.png?ex=68a39f82&is=68a24e02&hm=6809989ff04c53d0447f70050c3b5b25cb3f59d9fdac9e223d3006f3f4170b0d&=&format=webp"
+  },
+  "brown_mouse": {
+    "name": "Brown Mouse",
+    "value": "0.7 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T21:51:21.156000+00:00",
+    "message_id": 1406757319081066679,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406755608891228301/latest.png?ex=68a39ec1&is=68a24d41&hm=1be008a6188b5a1fc4aedbcead0b1071a3efddffd3d64ea48b4485e9d7818e75&=&format=webp"
+  },
+  "moth": {
+    "name": "Moth",
+    "value": "2.5 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-31T08:16:07.596000+00:00",
+    "message_id": 1411625590859235350,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411625507497185400/latest.png?ex=68b55633&is=68b404b3&hm=d2e8e05f3901ab9c9d95a0a0e7ce7a88e2547a79015a463cc04975c28816d2bd&=&format=webp"
+  },
+  "petal_bee": {
+    "name": "Petal Bee",
+    "value": "6 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-31T08:14:59.973000+00:00",
+    "message_id": 1411625307227558002,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411625233273851984/latest.png?ex=68b555f2&is=68b40472&hm=319e6505b9b5a968534621c49db1d19e5828e22b110e497c2401d668e753426b&=&format=webp"
+  },
+  "snail": {
+    "name": "Snail",
+    "value": "2 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-31T08:13:39.584000+00:00",
+    "message_id": 1411624970051911761,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411624896882020436/latest.png?ex=68b555a2&is=68b40422&hm=0192932e7e21e3cce7b76cf06235c3dee53facb35afc89be51a36d03f7bc052d&=&format=webp"
+  },
+  "catterpillar": {
+    "name": "Catterpillar",
+    "value": "3 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-31T08:13:05.845000+00:00",
+    "message_id": 1411624828540162098,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411624744012349500/latest.png?ex=68b5557d&is=68b403fd&hm=59bbdf527092fe5872cf3e7152101549b38ca6b8dae9fdb25eb060452d76b9bf&=&format=webp"
+  },
+  "tarantula_hawk": {
+    "name": "Tarantula Hawk",
+    "value": "3 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-31T08:12:29.784000+00:00",
+    "message_id": 1411624677289492521,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411624591927017512/latest.png?ex=68b55559&is=68b403d9&hm=1f5b0e93fd13b83c419465f281cad6ea1538490fb991cb5c1a019d45489bd24e&=&format=webp"
+  },
+  "grey_mouse": {
+    "name": "Grey Mouse",
+    "value": "1 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-31T07:27:59.395000+00:00",
+    "message_id": 1411613476866228274,
+    "image_url": "https://media.discordapp.net/attachments/1391477739680301187/1411613365138100305/latest.png?ex=68b54ae4&is=68b3f964&hm=3a8e9a0a5adeea22def666a19b3da104169fbc3fb3fae03e11876aa87c0be0fe&=&format=webp"
+  },
+  "pancake_mole": {
+    "name": "Pancake Mole",
+    "value": "3 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T21:37:12.111000+00:00",
+    "message_id": 1406753757928099920,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406743413407219874/latest.png?ex=68a39365&is=68a241e5&hm=10d5edeaa02bd0e8551dcc1220cef2ff6074fdb4d819db35d81a563a2de0eaaf&=&format=webp"
+  },
+  "nihonzaru": {
+    "name": "Nihonzaru",
+    "value": "13 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-17T21:36:55.239000+00:00",
+    "message_id": 1406753687162060951,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406743364484858087/latest.png?ex=68a3935a&is=68a241da&hm=08b2c4c9294032393ebe5dfec8c9ea059ad98b3afb7aa8d49657558866668655&=&format=webp"
+  },
+  "tsuchinoko": {
+    "name": "Tsuchinoko",
+    "value": "Unreleased",
+    "demand": "Unknown",
+    "last_updated": "2025-08-17T21:35:52.667000+00:00",
+    "message_id": 1406753424715944068,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406743318234398832/latest.png?ex=68a3934f&is=68a241cf&hm=7d58068d21354f2361320ff1adabb84f1a289a13554e955ae43c1bdbb0df3123&=&format=webp"
+  },
+  "spotted_deer": {
+    "name": "Spotted Deer",
+    "value": "0.3 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T21:34:54.941000+00:00",
+    "message_id": 1406753182595551272,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406743264140329072/latest.png?ex=68a39342&is=68a241c2&hm=01f5749533a3cec4634143f0fbbd08399fa34922e02ba92fb5c92a52f6cd0bc7&=&format=webp"
+  },
+  "rooster": {
+    "name": "Rooster",
+    "value": "0.3 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T21:32:35.163000+00:00",
+    "message_id": 1406752596324126800,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406743213393444974/latest.png?ex=68a39336&is=68a241b6&hm=f2e0e4ccb2b61d022ff2588f831c783fbf39c3002ecb5f419225ac23a0070537&=&format=webp"
+  },
+  "pig": {
+    "name": "Pig",
+    "value": "0.3 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T21:32:14.866000+00:00",
+    "message_id": 1406752511192334357,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406743182246678598/latest.png?ex=68a3932e&is=68a241ae&hm=a48a3319f92787d6acf3797d98f0a9ef94175c74d2c9fc42bba20b73ce46b078&=&format=webp"
+  },
+  "orange_tabby": {
+    "name": "Orange Tabby",
+    "value": "4 Mimic Value",
+    "demand": "High",
+    "last_updated": "2025-08-17T21:31:39.255000+00:00",
+    "message_id": 1406752361829105694,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406743157210878033/latest.png?ex=68a39328&is=68a241a8&hm=f04d955f8ff6a8e914c814ff11a8fde6d0c3cca3ce56f860489c299e7e6783f3&=&format=webp"
+  },
+  "monkey": {
+    "name": "Monkey",
+    "value": "0.3 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T21:31:13.789000+00:00",
+    "message_id": 1406752255016960010,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406743119352955112/latest.png?ex=68a3931f&is=68a2419f&hm=25dd8b0fbec132ff8c3ad6adb8fbf5604c6ddc0cfbb47b9b187c63b434603c24&=&format=webp"
+  },
+  "hedgehog": {
+    "name": "Hedgehog",
+    "value": "1 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T21:30:43.925000+00:00",
+    "message_id": 1406752129758134405,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406742752099569715/1000.png?ex=68a392c8&is=68a24148&hm=d05d82a4cd6fcac204138c755e38a6451d3e1280c419911be8945239aa7bedc2&=&format=webp&width=817&height=817"
+  },
+  "kiwi": {
+    "name": "Kiwi",
+    "value": "1 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T21:30:16.470000+00:00",
+    "message_id": 1406752014603649080,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406742660940828732/latest.png?ex=68a392b2&is=68a24132&hm=97c788085653d20b95d9564b6c5ec63b4c6feba77c5cbf3227a3458d61e1295f&=&format=webp"
+  },
+  "wasp": {
+    "name": "Wasp",
+    "value": "1 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T20:50:40.110000+00:00",
+    "message_id": 1406742047427137606,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406740809205944383/latest.png?ex=68a390f8&is=68a23f78&hm=303b57d2cb50483a9ccbd809b4706bbc7b097e78d390ae256c0de25d5e1c6e9b&=&format=webp"
+  },
+  "honey_bee": {
+    "name": "Honey Bee",
+    "value": "1 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T20:50:21.830000+00:00",
+    "message_id": 1406741970755256450,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406740781942702120/latest.png?ex=68a390f2&is=68a23f72&hm=7a6d084c43dc8fdf3d72ac78ab05fefd7c78a6f823360c190a5fe4ef474f5283&=&format=webp"
+  },
+  "seal": {
+    "name": "Seal",
+    "value": "2 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T20:49:52.339000+00:00",
+    "message_id": 1406741847061037098,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406740760451350558/latest.png?ex=68a390ed&is=68a23f6d&hm=d621203d7d93c0c41842941cc0ec5c9a5b415730ff4ca88896864f9ce38c1e78&=&format=webp"
+  },
+  "orangutan": {
+    "name": "Orangutan",
+    "value": "0.5 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:49:10.944000+00:00",
+    "message_id": 1406741673437823027,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406740728956059759/latest.png?ex=68a390e5&is=68a23f65&hm=0252192ad2c7d5ab1983ae305163c4b02785d0b8be06c246c47e8974db50f535&=&format=webp"
+  },
+  "sea_turtle": {
+    "name": "Sea Turtle",
+    "value": "2 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:48:32.069000+00:00",
+    "message_id": 1406741510384517182,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406740701147955330/latest.png?ex=68a390df&is=68a23f5f&hm=86c3717aa187baeab1d5d1de3bc7ac18254d8c7fde2e9ae23f9fcf5cd7e67dbf&=&format=webp"
+  },
+  "toucan": {
+    "name": "Toucan",
+    "value": "3 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-08-17T20:46:24.411000+00:00",
+    "message_id": 1406740974947795105,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406740670777004224/latest.png?ex=68a390d7&is=68a23f57&hm=b4ea9a7bc92465cf06373e874b90c7f3729ed28270452dc78bac27b5489e09f9&=&format=webp"
+  },
+  "flamingo": {
+    "name": "Flamingo",
+    "value": "1 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:46:04.206000+00:00",
+    "message_id": 1406740890201886801,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406739954708779088/latest.png?ex=68a3902d&is=68a23ead&hm=d58c3b430b4da8c4e5a05cada4d5153efe3b5c7f21b8b206f56ac49995f5fb5e&=&format=webp"
+  },
+  "sunny_side_chicken": {
+    "name": "Sunny Side Chicken",
+    "value": "0.7 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:26:45.166000+00:00",
+    "message_id": 1406736028835909663,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406735866159956109/latest.png?ex=68a38c5e&is=68a23ade&hm=f9fbe53e5da0cb3bd4020b84ea901a1d9c2b3eb9f64db4dc6851a3f502186e91&=&format=webp"
+  },
+  "maneki_neo": {
+    "name": "Maneki Neo",
+    "value": "0.7 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:25:52.617000+00:00",
+    "message_id": 1406735808429297808,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406735655614152744/latest.png?ex=68a38c2c&is=68a23aac&hm=71928aff30761f95ead18b0989e4bcb6afe30fee4c11890241ed1cba2adaef62&=&format=webp"
+  },
+  "shiba_inu": {
+    "name": "Shiba inu",
+    "value": "0.4 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T20:24:51.819000+00:00",
+    "message_id": 1406735553424265369,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406735473392615454/latest.png?ex=68a38c00&is=68a23a80&hm=f5a32d4659a87d5dc78ccbac9a785e1f0e0cd26131404ebdf8be96c013b9599a&=&format=webp"
+  },
+  "deer": {
+    "name": "Deer",
+    "value": "0.1 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T20:24:19.232000+00:00",
+    "message_id": 1406735416744218797,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406735320073900212/latest.png?ex=68a38bdc&is=68a23a5c&hm=360e88a9e66e36a4c0e5a4b40a8cb27468fc3bd79540ba43537619d48836c67d&=&format=webp"
+  },
+  "dog": {
+    "name": "Dog",
+    "value": "0.1 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T20:12:06.262000+00:00",
+    "message_id": 1406732342445215834,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406732272245145662/latest.png?ex=68a38905&is=68a23785&hm=0848f79ce2a2b1ba19d2d7c7ed5097250c192a475d82826eadf3c3569bd0949d&=&format=webp"
+  },
+  "cat": {
+    "name": "Cat",
+    "value": "0.8 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:22:02.662000+00:00",
+    "message_id": 1406734843928383489,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406734658758246592/latest.png?ex=68a38b3e&is=68a239be&hm=571e7a610f8254d813d23a08d5b21163705f6f59ecae067498715854a3467161&=&format=webp"
+  },
+  "black_bunny": {
+    "name": "Black Bunny",
+    "value": "0.4 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:21:03.445000+00:00",
+    "message_id": 1406734595554021489,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406734495356551189/latest.png?ex=68a38b17&is=68a23997&hm=6f03d06b4b6f1521be0cd09b1519703c6a6f986ba9c786db2c6e8bf75a8fd91b&=&format=webp"
+  },
+  "jackalope": {
+    "name": "Jackalope",
+    "value": "0.4 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:20:08.803000+00:00",
+    "message_id": 1406734366368993331,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406734287310426233/latest.png?ex=68a38ae5&is=68a23965&hm=7d97ded35f7d652fecca2dc78bea30973bf6c1c51ce9aa1335a1b928cd0af642&=&format=webp"
+  },
+  "bacon_pig": {
+    "name": "Bacon Pig",
+    "value": "0.6 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:19:31.799000+00:00",
+    "message_id": 1406734211162837064,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406734117395107983/latest.png?ex=68a38abd&is=68a2393d&hm=ad33cbe577da9cd4af9052c08ac2d6d2198d1edf49a9b48c244d8c0cf6f6a583&=&format=webp"
+  },
+  "bee": {
+    "name": "Bee",
+    "value": "0.6 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:16:10.060000+00:00",
+    "message_id": 1406733365008138323,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406733262432374887/latest.png?ex=68a389f1&is=68a23871&hm=03013698b9fde1700e10521c890d98bb0587e7dfddec6c201c9cffe694a25573&=&format=webp"
+  },
+  "dairy_cow": {
+    "name": "Dairy Cow",
+    "value": "0.4 Mimic Value",
+    "demand": "Low",
+    "last_updated": "2025-08-17T20:13:53.863000+00:00",
+    "message_id": 1406732793756647464,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406732693374369912/latest.png?ex=68a38969&is=68a237e9&hm=879f89fd371b086abb0b526ed3c9c71387fc1d3d90f68480a705f003aa0a9415&=&format=webp"
+  },
+  "golden_lab": {
+    "name": "Golden Lab",
+    "value": "0.3 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T20:12:56.921000+00:00",
+    "message_id": 1406732554924462080,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406732440659165375/latest.png?ex=68a3892d&is=68a237ad&hm=893ed0219c4e404c83f6c58c5656e90d4d4e4917ec2299186009e7054bac41ab&=&format=webp"
+  },
+  "bunny": {
+    "name": "Bunny",
+    "value": "0.1 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T20:11:26.758000+00:00",
+    "message_id": 1406732176753430559,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406732124048064612/latest.png?ex=68a388e2&is=68a23762&hm=b2428b0c51104be7494a681037457afd62cfa2aab16ebbfefcfba3ed5c86cdc3&=&format=webp"
+  },
+  "seagull": {
+    "name": "Seagull",
+    "value": "0.1 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T19:55:20.750000+00:00",
+    "message_id": 1406728125022212196,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406728057229934763/latest.png?ex=68a38518&is=68a23398&hm=bd78dbc1bebde0f14d419fb7ff05bc34ba6728b5c3a5311f51763660f36142d3&=&format=webp"
+  },
+  "crab": {
+    "name": "Crab",
+    "value": "0.1 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T19:54:36.303000+00:00",
+    "message_id": 1406727938598240276,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406727823045169233/latest.png?ex=68a384e0&is=68a23360&hm=ce604a57a6b4671c7dfa51bcec261ccadb98d928cf6cf503db3d4c27963481ea&=&format=webp"
+  },
+  "starfish": {
+    "name": "Starfish",
+    "value": "0.2 Mimic Value",
+    "demand": "Terrible",
+    "last_updated": "2025-08-17T19:50:46.253000+00:00",
+    "message_id": 1406726973698605128,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1406726773164605633/latest.png?ex=68a383e6&is=68a23266&hm=26739aff83a5834050d5cfcbd21fbe5fcf40e31db9cde411321085f371ae4eec&=&format=webp"
+  },
+  "seedling": {
+    "name": "Seedling",
+    "value": "7 Mimic Value",
+    "demand": "Medium",
+    "last_updated": "2025-09-01T08:12:05.708000+00:00",
+    "message_id": 1411986964172771329,
+    "image_url": "https://media.discordapp.net/attachments/1392596655903215677/1411932617430794300/latest.png?ex=68b67438&is=68b522b8&hm=cd7348895b82652641887091211f1b7026a8ee297117be7c0235e237d8a5827c&=&format=webp"
+  }
+}
